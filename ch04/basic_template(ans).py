@@ -1,6 +1,6 @@
-#----------practice start------------
+# ========== practice start ==============
 from flask import Flask, render_template
-#----------practice end--------------
+# ========== practice end ==============
 
 app = Flask(__name__)
 
@@ -8,7 +8,7 @@ app = Flask(__name__)
 def index():
     return '<h1>Hello!</h1>'
 
-#----------practice start------------
+# ========== practice start ==============
 @app.route('/user/<name>')
 def user(name):
     return render_template('delimiters.html',name_jinja=name)
@@ -31,7 +31,7 @@ def user_if(name):
 def user_for():
     lines = ["line1","line2","line3"]
     return render_template('for.html', Lines=lines)
-#----------practice end-------------- 
+# ========== practice end ==============
 
 
 if __name__=="__main__":

@@ -5,11 +5,11 @@ app = Flask(__name__)
 
 
 
-#----------practice start------------
+# ========== practice start ==============
 @app.route('/')
 def index():
     return render_template("include.html", page_header="include")
-#----------practice end-------------- 
+# ========== practice end ==============
 
 
 if __name__=="__main__":

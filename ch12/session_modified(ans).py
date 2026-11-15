@@ -18,13 +18,13 @@ def get_session():
         session["form_data"]=request.form
         return redirect(url_for("get_session"))
     
-    # practice start
+    # ========== practice start ==============
     if not session.get("li1"):
         session["li1"]=[1,2,3]
     else:
         session["li1"].append(4)
         # session.modified = True # in order to  edit content of session
-    # practice end
+    # ========== practice end ==============
     
     data = [["method:", request.method],
             ["base_url:", request.base_url],

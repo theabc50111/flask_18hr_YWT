@@ -1,10 +1,10 @@
 import pytest
-# ========== practice start ==========
+# ========== practice start ==============
 from markupsafe import Markup
 
 from get_post_app import app
 
-# ========== practice end ==========
+# ========== practice end ==============
 
 
 @pytest.fixture()
@@ -20,7 +20,7 @@ def test_flask_app():
 def client(test_flask_app):
     return test_flask_app.test_client()
 
-# ========== practice start ==========
+# ========== practice start ==============
 def test_get_request(client):
     response = client.get("/test_get", query_string={"a": 10, "b": "value_of_b"})
     print(f"***** {response.data} *****")
@@ -44,4 +44,4 @@ def test_post_request(client):
     assert response.status_code == 200
     assert "test_user@gmail.com" in response.data.decode("utf8")
 
-# ========== practice end ==========
+# ========== practice end ==============

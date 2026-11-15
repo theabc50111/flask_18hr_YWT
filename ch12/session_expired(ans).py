@@ -1,7 +1,7 @@
 from flask import Flask, render_template, request, redirect, url_for, session
-# practice start
+# ========== practice start ==============
 from datetime import datetime, timedelta
-# practice end
+# ========== practice end ==============
 
 
 
@@ -9,9 +9,9 @@ app = Flask(__name__)
 
 app.config['SECRET_KEY'] = 'hard to guess string'
 
-# practice start
+# ========== practice start ==============
 app.config['PERMANENT_SESSION_LIFETIME'] = timedelta(days=0,seconds=10)
-# practice end
+# ========== practice end ==============
 
 @app.route('/')
 def index():

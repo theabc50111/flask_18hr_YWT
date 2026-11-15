@@ -1,4 +1,4 @@
-#----------practice start------------
+# ========== practice start ==============
 import sqlalchemy as db
 
 #連接資料庫
@@ -78,7 +78,7 @@ connection.commit()
 connection.close()
 engine.dispose()
 
-#----------practice end--------------
+# ========== practice end ==============
 
 
 # -----------UPDATE seq and restore database--------------

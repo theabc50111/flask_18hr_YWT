@@ -7,13 +7,13 @@ app = Flask(__name__)
 app.config['SECRET_KEY'] = 'hard to guess string'
 app.config['PERMANENT_SESSION_LIFETIME'] = timedelta(days=1)
 
-# practice start
+# ========== practice start ==============
 @app.after_request
 def clear_session(response):
     if request.form.get("session") and request.form["session"]=="True":
         session.clear()
     return response
-# practice end
+# ========== practice end ==============
 
 
 @app.route('/')

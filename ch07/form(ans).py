@@ -9,7 +9,7 @@ def index():
                            page_header="page_header")
 
 
-# practice start
+# ========== practice start ==============
 @app.route('/form')
 def get_form():
     return render_template('form.html', page_header="Form")
@@ -20,7 +20,7 @@ def form_result():
             ["base_url:", request.base_url],
             ["form data:", request.form]]
     return render_template('form_result.html', page_header="Form data", data=data)
-# practice end
+# ========== practice end ==============
 
 
 if __name__ == "__main__":

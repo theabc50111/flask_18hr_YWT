@@ -1,6 +1,6 @@
-# practice start
+# ========== practice start ==============
 from flask import Flask, render_template, request, redirect, url_for
-# practice end
+# ========== practice end ==============
 
 from datetime import datetime
 
@@ -12,7 +12,7 @@ def index():
                            page_header="page_header",
                            current_time=datetime.utcnow())
 
-# practice start
+# ========== practice start ==============
 @app.route('/prg', methods=['GET','POST'])
 def post_redirect_get():
     if request.method=="POST":

@@ -1,6 +1,6 @@
-#----------practice start------------
+# ========== practice start ==============
 from flask import Flask, abort
-#----------practice end--------------
+# ========== practice end ==============
 
 app = Flask(__name__)
 
@@ -9,13 +9,13 @@ app = Flask(__name__)
 def index():
     return "<h1>Hi</h1>"
 
-# ----------practice start------------
+# ========== practice start ==============
 @app.route('/user/<int:id_>')
 def get_user(id_):
     if id_ > 100:
         abort(404)
     return f'<h1>Hello, No.{id_} user</h1>'
-# ----------practice end--------------
+# ========== practice end ==============
 
 
 if __name__ == '__main__':

@@ -16,7 +16,7 @@ table_customers = db.Table('customers', metadata, autoload_with=engine)
 table_invoices = db.Table('invoices', metadata, autoload_with=engine)
 
 
-#----------practice start------------
+# ========== practice start ==============
 # and/or
 query = db.select(table_invoices.c.InvoiceId, table_invoices.c.BillingCountry, table_invoices.c.Total).select_from(table_invoices).where(db.and_(table_invoices.c.BillingCountry=="Argentina", table_invoices.c.Total>=2))
 proxy = connection.execute(query)
@@ -77,7 +77,7 @@ print(f"The cost larger than 10 times of cheapest cost {results}",end="\n"+("-"*
 raw_query = text("INSERT INTO genres(GenreId, Name) VALUES(:GenreId, :Name)")  # avoid sql injection 
 connection.execute(raw_query, {"GenreId": 30, "Name": "New type music"})
 connection.commit()
-#----------practice end------------
+# ========== practice end ==============
 
 # Close connection & engine
 connection.close()

@@ -1,12 +1,12 @@
-# practice start
+# ========== practice start ==============
 from flask import Flask, render_template, request, redirect, url_for, session
-# practice end
+# ========== practice end ==============
 
 app = Flask(__name__)
 
-# practice start
+# ========== practice start ==============
 app.config['SECRET_KEY'] = 'hard to guess string'
-# practice end
+# ========== practice end ==============
 
 @app.route('/')
 def index():
@@ -14,7 +14,7 @@ def index():
                            page_header="Index")
 
 
-# practice start
+# ========== practice start ==============
 @app.route('/session', methods=['GET', 'POST'])
 def get_session():
     if request.method == "POST":
@@ -26,7 +26,7 @@ def get_session():
             ["session:", session],
             ["session['form_data']:", session.get("form_data")]]
     return render_template('session.html', page_header="Form", data=data)
-# practice end
+# ========== practice end ==============
  
 
 if __name__ == "__main__":

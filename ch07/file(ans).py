@@ -1,17 +1,17 @@
 from flask import Flask, render_template, request
 
-# practice start
+# ========== practice start ==============
 from pathlib import Path
 import uuid
-# practice end
+# ========== practice end ==============
 
 app = Flask(__name__)
 
-# practice start
+# ========== practice start ==============
 UPLOAD_FOLDER = Path(__file__).resolve().parent/'uploaded'
 app.config['UPLOAD_FOLDER'] = UPLOAD_FOLDER
 app.config['MAX_CONTENT_LENGTH'] = 16 * 1024 * 1024  # 16MB
-# practice end
+# ========== practice end ==============
 
 @app.route('/')
 def index():
@@ -19,7 +19,7 @@ def index():
                            page_header="page_header")
 
 
-# practice start
+# ========== practice start ==============
 @app.route('/file', methods=['GET', 'POST'])
 def get_file():
     if request.method == "GET":
@@ -33,7 +33,7 @@ def get_file():
                 ["base_url:", request.base_url],
                 ["file:",request.files]]
         return render_template('form_result.html', page_header="review file", data=data)
-# practice end
+# ========== practice end ==============
 
 
 if __name__ == "__main__":

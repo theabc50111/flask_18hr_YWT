@@ -1,4 +1,4 @@
-# ========== practice start ==========
+# ========== practice start ==============
 from submodule1.calculate import Multiplicator, add_two_num
 
 
@@ -21,4 +21,4 @@ class TestMultiplicator:
         res = multiplicator_1.multiply()
         assert res == 21  # try 20 as answer
 
-# ========== practice end ==========
+# ========== practice end ==============

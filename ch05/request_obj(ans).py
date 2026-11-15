@@ -7,7 +7,7 @@ app = Flask(__name__)
 def index():
     return "Hi"
 
-# ----------practice start------------
+# ========== practice start ==============
 @app.route("/req")
 def req():
     data = [["args:", request.args],
@@ -23,7 +23,7 @@ def req():
            ["base_url:", request.base_url],
            ["remote_addr:", request.remote_addr]]
     return render_template("req_obj.html",data=data)
-# ----------practice end--------------
+# ========== practice end ==============
 
 
 if __name__ == '__main__':

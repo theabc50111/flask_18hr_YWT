@@ -6,17 +6,17 @@ from pathlib import Path
 
 from flask import Flask, redirect, render_template, request, session, url_for
 
-# ========== practice start ==========
+# ========== practice start ==============
 from flask_session import Session
-# ========== practice end ==========
+# ========== practice end ==============
 
 app = Flask(__name__)
 app.config["SECRET_KEY"] = "hard to guess string"
-# ========== practice start ==========
+# ========== practice start ==============
 app.config["SESSION_TYPE"] = "filesystem"
 app.config["SESSION_FILE_DIR"] = Path(__file__).parent / "flask_session"
 Session(app)
-# ========== practice end ==========
+# ========== practice end ==============
 
 
 @app.route("/")
@@ -33,7 +33,7 @@ def login():
     return render_template("login.html", page_header="Login")
 
 
-# ========== practice start ==========
+# ========== practice start ==============
 @app.route("/observe_session")
 def observe_session():
     session_id = request.cookies.get("session")
@@ -58,7 +58,7 @@ def observe_session():
     return render_template(
         "observe_session.html", page_header="Session Data(server side)", data=data
     )
-# ========== practice end ==========
+# ========== practice end ==============
 
 
 if __name__ == "__main__":

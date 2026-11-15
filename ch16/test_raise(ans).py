@@ -7,7 +7,7 @@ def divide(a, b):
     return a / b
 
 
-# ========== practice start ==========
+# ========== practice start ==============
 def test_divide_by_zero():
     with pytest.raises(ValueError) as exc_info:
         divide(10, 0)
@@ -15,4 +15,4 @@ def test_divide_by_zero():
     print(type(exc_info.value), exc_info.value)
     assert (not isinstance(exc_info.value, ZeroDivisionError)) and "Division by zero" in str(exc_info.value)
 
-# ========== practice end ==========
+# ========== practice end ==============

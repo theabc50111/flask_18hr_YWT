@@ -1,14 +1,14 @@
 from flask import Flask, render_template, request
 
-# practice start
+# ========== practice start ==============
 from flask_wtf import FlaskForm
 from wtforms import StringField, SubmitField, RadioField
 from wtforms.validators import DataRequired
-# practice end
+# ========== practice end ==============
 
 app = Flask(__name__)
 
-# practice start
+# ========== practice start ==============
 app.config['SECRET_KEY'] = 'hard to guess string'
 
 class NameForm(FlaskForm):
@@ -16,7 +16,7 @@ class NameForm(FlaskForm):
     password = StringField('password?')
     gender = RadioField('gender?', choices=[1, 2])
     submit = SubmitField('Submit')
-# practice end
+# ========== practice end ==============
 
 @app.route('/')
 def index():
@@ -24,7 +24,7 @@ def index():
                            page_header="page_header")
 
 
-# practice start
+# ========== practice start ==============
 @app.route('/wtf_form', methods=['GET', 'POST'])
 def wtf_form():
     form = NameForm()
@@ -36,7 +36,7 @@ def wtf_form():
                 ["form data:", request.form]]
         return render_template('form_result.html',
                                page_header="Form data", data=data)
-# practice end
+# ========== practice end ==============
 
 if __name__ == "__main__":
     app.run(debug=True)

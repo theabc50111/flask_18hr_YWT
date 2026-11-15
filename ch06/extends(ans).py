@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 
 
-#----------practice start------------
+# ========== practice start ==============
 @app.route('/')
 def index():
     return render_template("basic_extends.html", page_header = "Page header")
@@ -17,7 +17,7 @@ def block():
 @app.route('/super')
 def jinja2_super():
     return render_template("super.html", page_header = "test super()")
-#----------practice end-------------- 
+# ========== practice end ==============
 
 
 if __name__=="__main__":

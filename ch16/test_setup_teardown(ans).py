@@ -1,4 +1,4 @@
-# ========== practice start ==========
+# ========== practice start ==============
 def setup_module():
     print("@@@@@@@@@@ setup_module @@@@@@@@@@")
 
@@ -19,10 +19,10 @@ def test_some_func():
     print("start test_some_func()")
     assert True
 
-# ========== practice end ==========
+# ========== practice end ==============
 
 
-# ========== practice start ==========
+# ========== practice start ==============
 class TestsSomeClass:
     def setup_class():
         print("********* setup_class *********")
@@ -44,4 +44,4 @@ class TestsSomeClass:
     def teardown_class():
         print("********** teardown_class **********")
 
-# ========== practice end ==========
+# ========== practice end ==============

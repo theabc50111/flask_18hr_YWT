@@ -1,16 +1,16 @@
-#----------practice start------------
+# ========== practice start ==============
 from flask import Flask, request
-#----------practice end--------------
+# ========== practice end ==============
 
 app = Flask(__name__)
 
 
-#----------practice start------------
+# ========== practice start ==============
 @app.route('/')
 def index():
     url = request.url
     return f'<p>link is {url}</p>'
-#----------practice end--------------
+# ========== practice end ==============
 
 if __name__ == '__main__':
     app.run(debug=True)
