@@ -7,9 +7,9 @@ app = Flask(__name__)
 def index():
     return '<h1>Hello!</h1>'
 
-#----------practice start------------
+# ========== practice start ==============
 
-#----------practice end-------------- 
+# ========== practice end ==============
 
 
 if __name__=="__main__":

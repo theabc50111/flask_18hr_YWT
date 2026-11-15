@@ -6,9 +6,9 @@ app = Flask(__name__)
 app.config['SECRET_KEY'] = 'hard to guess string'
 app.config['PERMANENT_SESSION_LIFETIME'] = timedelta(days=1)
 
-# practice start
+# ========== practice start ==============
 
-# practice end
+# ========== practice end ==============
 
 
 @app.route('/')

@@ -18,9 +18,9 @@ def get_session():
         session["form_data"]=request.form
         return redirect(url_for("get_session"))
     
-    # practice start
+    # ========== practice start ==============
 
-    # practice end
+    # ========== practice end ==============
     
     data = [["method:", request.method],
             ["base_url:", request.base_url],

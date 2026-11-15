@@ -13,10 +13,10 @@ def index():
                            page_header="index page")
 
 
-# ----------practice start------------
-# ----------practice end------------
+# ========== practice start ==============
+# ========== practice end ==============
 
 
 if __name__ == "__main__":
-    # ----------practice start------------
-    # ----------practice end------------
+    # ========== practice start ==============
+    # ========== practice end ==============

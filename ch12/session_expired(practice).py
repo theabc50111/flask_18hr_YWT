@@ -1,7 +1,7 @@
 from flask import Flask, render_template, request, redirect, url_for, session
-# practice start
+# ========== practice start ==============
 
-# practice end
+# ========== practice end ==============
 
 
 
@@ -9,9 +9,9 @@ app = Flask(__name__)
 
 app.config['SECRET_KEY'] = 'hard to guess string'
 
-# practice start
+# ========== practice start ==============
 
-# practice end
+# ========== practice end ==============
 
 @app.route('/')
 def index():

@@ -9,8 +9,8 @@ def index():
                            page_header="page_header")
 
 
-# practice start
-# practice end
+# ========== practice start ==============
+# ========== practice end ==============
 
 
 if __name__ == "__main__":

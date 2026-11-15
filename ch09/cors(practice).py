@@ -6,8 +6,8 @@ from flask import Flask, render_template, request, url_for
 app = Flask(__name__)
 
 
-# ----------practice start------------
-# ----------practice end------------
+# ========== practice start ==============
+# ========== practice end ==============
 
 
 if __name__ == "__main__":

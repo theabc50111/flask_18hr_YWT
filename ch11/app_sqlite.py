@@ -20,7 +20,7 @@ def index():
                            page_header="page_header",
                            current_time=datetime.utcnow())
 
-# ========== practice start ==========
+# ========== practice start ==============
 @app.route('/data-list')
 def data_list():
     # query string
@@ -80,7 +80,7 @@ def data_edit():
         connection.close()
         return render_template('data_edit.html',
                                 page_header="edit data",id_list=id_list)
-# ========== practice end ==========
+# ========== practice end ==============
 
 
 if __name__ == "__main__":

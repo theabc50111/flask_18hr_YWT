@@ -8,8 +8,8 @@ app = Flask(__name__)
 def index():
     return "Hi"
 
-#----------practice start------------
-#----------practice end--------------
+# ========== practice start ==============
+# ========== practice end ==============
 
 if __name__ == '__main__':
     app.run(debug=True)

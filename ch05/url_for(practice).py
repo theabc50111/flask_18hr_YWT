@@ -1,6 +1,6 @@
-#----------practice start------------
+# ========== practice start ==============
 
-#----------practice end--------------
+# ========== practice end ==============
 
 
 app = Flask(__name__)
@@ -13,9 +13,9 @@ def index():
 def user(name):
     return render_template('delimiters.html')
 
-#----------practice start------------
+# ========== practice start ==============
 
-#----------practice end-------------- 
+# ========== practice end ==============
 
 
 if __name__=="__main__":

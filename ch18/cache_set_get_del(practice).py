@@ -7,20 +7,20 @@ app.config['CACHE_TYPE'] = 'SimpleCache'
 cache = Cache(app)
 
 
-# ========== practice start ==========
-# ========== practice end ==========
+# ========== practice start ==============
+# ========== practice end ==============
 
 
-# ========== practice start ==========
-# ========== practice end ==========
+# ========== practice start ==============
+# ========== practice end ==============
 
 
-# ========== practice start ==========
-# ========== practice end ==========
+# ========== practice start ==============
+# ========== practice end ==============
 
 
-# ========== practice start ==========
-# ========== practice end ==========
+# ========== practice start ==============
+# ========== practice end ==============
 
 
 if __name__ == "__main__":

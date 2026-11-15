@@ -6,13 +6,13 @@ from pathlib import Path
 
 from flask import Flask, redirect, render_template, request, session, url_for
 
-# ========== practice start ==========
-# ========== practice end ==========
+# ========== practice start ==============
+# ========== practice end ==============
 
 app = Flask(__name__)
 app.config["SECRET_KEY"] = "hard to guess string"
-# ========== practice start ==========
-# ========== practice end ==========
+# ========== practice start ==============
+# ========== practice end ==============
 
 
 @app.route("/")
@@ -29,8 +29,8 @@ def login():
     return render_template("login.html", page_header="Login")
 
 
-# ========== practice start ==========
-# ========== practice end ==========
+# ========== practice start ==============
+# ========== practice end ==============
 
 
 if __name__ == "__main__":

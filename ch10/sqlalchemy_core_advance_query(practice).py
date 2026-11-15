@@ -16,8 +16,8 @@ table_customers = db.Table('customers', metadata, autoload_with=engine)
 table_invoices = db.Table('invoices', metadata, autoload_with=engine)
 
 
-#----------practice start------------
-#----------practice end------------
+# ========== practice start ==============
+# ========== practice end ==============
 
 # Close connection & engine
 connection.close()

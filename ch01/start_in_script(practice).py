@@ -6,5 +6,5 @@ app = Flask(__name__)
 def index():
     return '<h1>Hello World!</h1>'
 
-#----------practice start------------
-#----------practice end--------------
+# ========== practice start ==============
+# ========== practice end ==============
