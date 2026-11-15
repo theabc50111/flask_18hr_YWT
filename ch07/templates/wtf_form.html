@@ -11,9 +11,9 @@
     {{form.gender.label}}
     {% for gender_selection in form.gender %}
     {{ gender_selection(class="btn-check") }}
-    {{ gender_selection.label(class="btn btn-outline-success") }}
+    {{ gender_selection.label(class="btn btn-outline theme-success") }}
     {% endfor %}
-    {{ form.submit(id="sub1",class="btn btn-primary") }}
+    {{ form.submit(id="sub1",class="btn btn-solid theme-primary") }}
 </form>
 <!-- practice end -->
 {% endblock page_content %}

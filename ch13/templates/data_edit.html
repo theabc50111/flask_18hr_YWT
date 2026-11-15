@@ -8,7 +8,7 @@
 
 <div class="container mt-5">
     <div class="row" id="msg-bar" style="display: {{ 'none' if request.method=='GET' else 'block' }}">
-        <div class="alert {{ 'alert-primary' if status=='Success' else 'alert-danger'}} " role="alert">
+        <div class="alert {{ 'theme-primary' if status=='Success' else 'theme-danger'}} " role="alert">
             {{ status }}
         </div>
     </div>
@@ -75,7 +75,7 @@
                             <label for="SupportRepId" class="form-label">SupportRepId</label>
                             <input type="text" name="SupportRepId" class="form-control" id="SupportRepId">
                         </div>
-                        <button type="submit" class="btn btn-primary">Submit</button>
+                        <button type="submit" class="btn btn-solid theme-primary">Submit</button>
                     </form>
                 </div>
             </div>
