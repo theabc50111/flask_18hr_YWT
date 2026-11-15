@@ -1,6 +1,6 @@
-# ----------practice start------------
+# ========== practice start ==============
 from flask import Flask
-# ----------practice end--------------
+# ========== practice end ==============
 
 app = Flask(__name__)
 
@@ -8,8 +8,8 @@ app = Flask(__name__)
 def index():
     return '<h1>Hello World!</h1>'
 
-# ----------practice start------------
-# ----------practice end--------------
+# ========== practice start ==============
+# ========== practice end ==============
 
 if __name__ == '__main__':
     app.run(debug=True)
