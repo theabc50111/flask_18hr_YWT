@@ -11,7 +11,7 @@
 {{ super() }}
 
 {% if insert_sucess==True %}
-<div class="alert alert-success mb-3" role="alert">
+<div class="alert theme-success mb-3" role="alert">
     Insert data successful
 </div>
 <table class="table table-striped table-hover table-bordered">
@@ -36,7 +36,7 @@
     </tbody>
 </table>
 {% elif insert_sucess==False %}
-<div class="alert alert-danger" role="alert">
+<div class="alert theme-danger" role="alert">
     Insert data falied
 </div>
 {% endif %}
