@@ -6,7 +6,7 @@ from flask import Flask, render_template, request
 from sqlalchemy import func
 
 # ========== practice start ==========
-# ========== practice start ==========
+# ========== practice end ==============
 from flask_session import Session
 
 app = Flask(__name__)

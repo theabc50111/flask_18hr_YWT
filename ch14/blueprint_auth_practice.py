@@ -24,7 +24,7 @@ def login_required(role=None):
         def wrapper(*args, **kwargs):
             if "username" not in session:
                 # ========== practice start ==========
-                # ========== practice start ==========
+                # ========== practice end ==============
             if role and session.get("role") != role:
                 print(f"session.get('role')={session.get('role')}, role={role}")
                 return render_template(

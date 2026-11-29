@@ -44,13 +44,13 @@ def index():
                            page_header="page_header",
                            current_time=datetime.utcnow())
 
-# practice start
+# ========== practice start ==============
 @app.route('/form', methods=['POST', "GET"])
 def get_form():
     
     return render_template('form.html', page_header="Form")
     
-        
+# ========== practice end ==============
 
 @app.route('/form_result', methods=['POST']) # default methods is "GET"
 def form_result():
