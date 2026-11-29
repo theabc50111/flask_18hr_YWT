@@ -17,9 +17,9 @@
             <div class="card ">
                 <div class="card-body">
                     <form method="POST" action="/data-edit">
-                        <div class="mb-3">
+                        <div class="form-field mb-3">
                             <label for="CustomerId" class="form-label">CustomerId</label>
-                            <select class="form-select" name="CustomerId"  id="CustomerId" aria-label="Default select example">
+                            <select class="form-select" name="CustomerId" id="CustomerId" aria-label="Default select example">
                                 {% for id in id_list %}
                                 <option value="{{ id }}">{{ id }}</option>
                                 {% endfor %}
