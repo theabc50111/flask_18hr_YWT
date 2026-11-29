@@ -22,7 +22,7 @@ def post_redirect_get():
             ["base_url:", request.base_url],
             ["form data:", request.form]]
     return render_template('session.html', page_header="Form", data=data)
-# practice 
+# ========== practice end ==============
 
 
 if __name__ == "__main__":

@@ -27,7 +27,7 @@ def login_required(role=None):
             if "username" not in session:
                 # ========== practice start ==============
                 return redirect(url_for("auth_app_100.login"))
-                # ========== practice start ==============
+                # ========== practice end ==============
             if role and session.get("role") != role:
                 print(f"session.get('role')={session.get('role')}, role={role}")
                 return render_template(

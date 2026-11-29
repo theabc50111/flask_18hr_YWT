@@ -8,7 +8,7 @@ from sqlalchemy import func
 # ========== practice start ==============
 from blueprint_options_auth_dir.blueprint_options_auth_ans import (
     blueprint_options_auth_app, login_required)
-# ========== practice start ==============
+# ========== practice end ==============
 from flask_session import Session
 
 app = Flask(__name__)
