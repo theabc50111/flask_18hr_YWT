@@ -1,61 +1,32 @@
+import functools
 from functools import wraps
-from pathlib import Path
+import sqlalchemy as db
+from flask import Flask, render_template, request, redirect, url_for, session
+from sqlalchemy import func
 
-# ========== practice start ==============
-from flask import Flask, redirect, render_template, request, session, url_for
+app = Flask(__name__)
 
-from flask_session import Session
-
-# ========== practice end ==============
-
-
-# ========== practice start ==============
-# ========== practice end ==============
-
-USERS = {
-    "alice": {"password": "aliceP@ssw0rd", "role": "user"},
-    "bob": {"password": "bobP@ssw0rd", "role": "admin"},
-}
+# session config
+app.secret_key = "secret_key"
 
 
+# 自訂裝飾器
 def login_required(role=None):
     def decorator(f):
         @wraps(f)
         def wrapper(*args, **kwargs):
             if "username" not in session:
                 # ========== practice start ==============
-                # ========== practice start ==============
+                # ========== practice end ==============
             if role and session.get("role") != role:
                 print(f"session.get('role')={session.get('role')}, role={role}")
                 return render_template(
-                    "index.html",
-                    page_header="Access Denied",
+                    "login.html",
+                    status="Fail: Role verification failed",
+                    page_header="login",
                 )
             return f(*args, **kwargs)
 
         return wrapper
 
     return decorator
-
-
-# ========== practice start ==============
-# ========== practice end ==============
-def login():
-    if request.method == "POST":
-        if request.form["username"] not in USERS.keys():
-            return render_template("index.html", page_header="User not found")
-        elif request.form["password"] != USERS.get(request.form["username"]).get("password"):
-            return render_template("index.html", page_header="Wrong password")
-        else:
-            session["username"] = request.form["username"]
-            session["password"] = request.form["password"]
-            session["role"] = USERS.get(session["username"]).get("role")
-        return redirect(url_for("data_list"))
-    return render_template("login.html", page_header="Login")
-
-
-# ========== practice start ==============
-# ========== practice end ==============
-def logout():
-    session.clear()
-    return redirect(url_for("index"))

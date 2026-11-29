@@ -50,7 +50,7 @@ def get_form():
     
     return render_template('form.html', page_header="Form")
     
-        
+# ========== practice end ==============
 
 @app.route('/form_result', methods=['POST']) # default methods is "GET"
 def form_result():

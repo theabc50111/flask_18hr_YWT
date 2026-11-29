@@ -5,8 +5,13 @@ import sqlalchemy as db
 from flask import Flask, render_template, request
 from sqlalchemy import func
 
+<<<<<<< HEAD
 # ========== practice start ==============
 # ========== practice start ==============
+=======
+# ========== practice start ==========
+# ========== practice end ==============
+>>>>>>> 50568dd (style(comments): fix and standardize practice block comment delimiters)
 from flask_session import Session
 
 app = Flask(__name__)
