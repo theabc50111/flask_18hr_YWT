@@ -47,7 +47,7 @@ def login():
             session["password"] = request.form["password"]
             session["role"] = USERS.get(session["username"]).get("role")
     # ========== practice start ==============
-    return render_template("new_login(ans).html")
+    return render_template("new_login_ans.html")
     # ========== practice end ==============
 
 
